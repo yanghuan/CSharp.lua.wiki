@@ -1,0 +1,37 @@
+## 1.哪些c#语法不支持？
+原则上所有的C#语法都将支持，目前实现到了C# 6.0。以下功能暂时未实现
+- Nullable 相关操作
+- async & await
+- 指针
+- 部分Linq 表达式语法，例如let语句
+
+## 2.支持哪些.net framwrok 类库？
+具体已经实现的见[CoreSystem.lua](https://github.com/yanghuan/CSharp.lua/tree/master/CSharp.lua/CoreSystem.Lua/CoreSystem),后面可能会在增加一些常用的，但是不会再增加多少了，这些已经基本够用了，已经包含了泛型集合类以及Linq。
+
+## 3.如果使用到了除基础类库以外的怎么办？
+默认编译时，会自动引用“mscorlib.dll;System.dll;System.Core.dll”,其余dll需要通过命令行参数'-l'进行加入。.net framwrok的dll仅使用文件名即可，其它dll需使用完整路径。这样编译会通过，但是需要自行把这些库导入到lua环境，并保证接口调用和命名规则。
+
+## 4.是否支持反射？
+转换时仅保存了最为核心的元数据信息，由于lua是动态语言天然支持很多动态的操作，所以通过字符串创建类，调用方法等也是可以的。为保证c#的接口要求，也已经实现部分反射的接口，但是需要依赖复杂元数据信息的无法支持，例如获取指定名称与参数类型的获取MethodInfo对象。可以使用c# dynamic关键字简化相关代码。  
+
+c#
+```csharp
+public void TestDynamic(object obj) {
+    dynamic a = obj;
+    int name = a.Name;
+    int age = a.Age;
+    int money = a.Got();
+}
+```
+lua
+```lua
+local testDynamic
+testDynamic = function (this, obj) 
+    local a = obj
+    local name = a.Name
+    local age = a.Age
+    local money = a:Got()
+end
+```
+## 5.Attribute支持
+因为仅保存最为核心元数据信息的原则，默认编译时通过Attribute附加的元数据信息不会进行存储。可以使用命令行参数“-a”进行开启。
