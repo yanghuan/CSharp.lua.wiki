@@ -7,7 +7,7 @@ CSharp.lua是一个将C#代码直接转换成lua代码的编译器，可生成�
 
 ## 完整实例
 - [fibonacci](https://github.com/yanghuan/CSharp.lua/tree/master/test/fibonacci)
-可参考此实例的配置，其完成C# code --> Lua  code --> run lua code 的完整流程。
+可参考此实例的配置，其完成C# code --> Lua  code --> load lua and run 的完整流程。
 
 交流讨论
 -------
