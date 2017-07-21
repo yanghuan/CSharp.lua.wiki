@@ -5,7 +5,7 @@
 - 指针
 - 部分Linq 表达式语法，例如let语句
 
-## 2.支持哪些.NET Framwrok 类库？
+## 2.支持哪些.NET类库？
 具体已经实现的见[CoreSystem.lua](https://github.com/yanghuan/CSharp.lua/tree/master/CSharp.lua/CoreSystem.Lua/CoreSystem),后面可能会在增加一些常用的，但是不会再增加多少了，这些已经基本够用了，已经包含了常用集合类以及Linq，CoreSystem库是对照.NET的源码实现的,与.net基础类库的一致性非常高。
 
 ## 3.如果使用到了除基础类库以外的怎么办？
