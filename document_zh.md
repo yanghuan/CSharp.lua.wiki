@@ -1,4 +1,4 @@
-CSharp.lua是一个将C#代码直接转换成lua代码的编译器，可生成等效且可读性良好的lua代码，并会针对lua的语法做出合理高效的转换，几尽支持所有的C#的语法功能，并实现了[CoreSystem.lua](https://github.com/yanghuan/CSharp.lua#coresystemlua)库,以支持.net framwork中最为核心和基础的功能。
+CSharp.lua是一个`工业级的`将C#代码直接转换成lua代码的编译器，可生成等效且`可读性良好的`lua代码，并会针对lua的语法做出合理高效的转换，`几尽支持所有的`C#的语法功能，并实现了[CoreSystem.lua](https://github.com/yanghuan/CSharp.lua#coresystemlua)库,以支持 .NET Standard中最为核心和基础的功能。
 
 ## 在线尝试
 https://yanghuan.github.io/external/bridgelua-editor/index.html
