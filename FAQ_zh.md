@@ -42,9 +42,8 @@ end
 ## 7.为什么不再使用[Bridge.lua](https://github.com/yanghuan/bridge.lua)?
 Bridge.lua 是在[Bridge.net](https://github.com/bridgedotnet/Bridge)基础上修改扩展而来的，Bridge.net使用的是[NRefactory](https://github.com/icsharpcode/NRefactory)来解析语法树,这个库已经不再维护，也已经被[Roslyn](https://github.com/dotnet/roslyn)所替代,使用Roslyn才能支持C#6.0+，Bridge.net使用的是字符串拼接直接生成代码的方式，而CSharp.lua是先输出lua AST,再输出lua源码,这种实现方式导致CSharp.lua在以下几点拥有巨大的优势，代码简洁以及可读性、编译速度、Bug修正、新语法标准的支持等，这对实现一个工业级的编译器至关重要。
 
-## 8.Unity3D的Lua热更新解决方案的支持
-按照[问题3](https://github.com/yanghuan/CSharp.lua/wiki/FAQ_zh#3%E5%A6%82%E6%9E%9C%E4%BD%BF%E7%94%A8%E5%88%B0%E4%BA%86%E9%99%A4%E5%9F%BA%E7%A1%80%E7%B1%BB%E5%BA%93%E4%BB%A5%E5%A4%96%E7%9A%84%E6%80%8E%E4%B9%88%E5%8A%9E)的答复自行处理，使用ulua, slua, tolua, xlua 等等的，均需要自行完成适配工作，由于开发此工具时，项目已经近乎完成，也已经支持服务器端代码导出为lua提供给客户端使用，就没有再进行支持Unity环境的开发。
-
-## 9. 是否可以支持.NET Core?
+## 8. 是否可以支持.NET Core?
 尝试移植过，发现部分api在.NET Core 2.0才会支持，目前.NET Core 2.0还没有Release，等正式发布后，会切换到.NET Core 2.0。
- 
+
+## 9.Unity3D的Lua热更新解决方案的支持
+按照[问题3](https://github.com/yanghuan/CSharp.lua/wiki/FAQ_zh#3%E5%A6%82%E6%9E%9C%E4%BD%BF%E7%94%A8%E5%88%B0%E4%BA%86%E9%99%A4%E5%9F%BA%E7%A1%80%E7%B1%BB%E5%BA%93%E4%BB%A5%E5%A4%96%E7%9A%84%E6%80%8E%E4%B9%88%E5%8A%9E)的答复自行处理，使用ulua, slua, tolua, xlua 等等的，均需要自行完成适配工作，由于开发此工具时，项目已经近乎完成，也已经支持服务器端代码导出为lua提供给客户端使用，就没有再进行支持Unity环境的开发。
