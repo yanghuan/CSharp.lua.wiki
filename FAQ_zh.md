@@ -6,10 +6,10 @@
 - 部分Linq 表达式语法，例如let语句
 
 ## 2.支持哪些.NET类库？
-具体已经实现的见[CoreSystem.lua](https://github.com/yanghuan/CSharp.lua/tree/master/CSharp.lua/CoreSystem.Lua/CoreSystem),后面可能会在增加一些常用的，但是不会再增加多少了，这些已经基本够用了，已经包含了常用集合类以及Linq，CoreSystem库是对照.NET的源码实现的,与.net基础类库的一致性非常高。
+具体已经实现的见[CoreSystem.lua](https://github.com/yanghuan/CSharp.lua/tree/master/CSharp.lua/CoreSystem.Lua/CoreSystem),后面可能会在增加一些常用的，但是不会再增加多少了，这些已经基本够用了，已经包含了常用集合类以及Linq，CoreSystem.lua库是对照.NET的源码实现的，保证了与.NET API接口的一致性。
 
 ## 3.如果使用到了除基础类库以外的怎么办？
-默认编译时，会自动引用“mscorlib.dll;System.dll;System.Core.dll”,其余dll需要通过命令行参数'-l'进行加入。.net framwrok的dll仅使用文件名即可，其它dll需使用完整路径。这样编译会通过，但是需要自行把这些库导入到lua环境，并保证接口调用和命名规则。
+默认编译时，会自动引用“mscorlib.dll;System.dll;System.Core.dll”,其余dll需要通过命令行参数'-l'进行加入。.NET 的dll仅使用文件名即可，其它dll需使用完整路径。这样编译会通过，但是需要自行把这些库导入到lua环境，并保证接口调用和命名规则。
 
 ## 4.是否支持反射？
 转换时仅保存了最为核心的元数据信息，由于lua是动态语言天然支持很多动态的操作，所以通过字符串创建类，调用方法等也是可以的。为保证C#的接口要求，也已经实现部分反射的接口，但是需要依赖复杂元数据信息的无法支持，例如获取指定名称与参数类型获取MethodInfo对象。可以使用c# dynamic关键字简化相关代码。  
@@ -40,7 +40,7 @@ end
 枚举使用时会直接转换成常数数值处理，默认就不需要保存其字面量相关的信息, 当需要使用字符信息时，会进行导出，例如使用 typeof、ToString、 Enum.TryPase等操作。
 
 ## 7.为什么不再使用[Bridge.lua](https://github.com/yanghuan/bridge.lua)?
-Bridge.lua 是在[Bridge.net](https://github.com/bridgedotnet/Bridge)基础上修改扩展而来的，Bridge.net使用的是[NRefactory](https://github.com/icsharpcode/NRefactory)来解析语法树,这个库已经不再维护，也已经被[Roslyn](https://github.com/dotnet/roslyn)所替代,使用Roslyn才能支持C#6.0+，Bridge.net使用的是字符串拼接直接生成代码的方式，而CSharp.lua是先输出lua AST,再输出lua源码,这种实现方式导致CSharp.lua在以下几点拥有巨大的优势，代码简洁以及可读性、编译速度、Bug修正、新语法标准的支持等，这对实现一个工业级的编译器至关重要。
+Bridge.lua是在[Bridge.NET](https://github.com/bridgedotnet/Bridge)基础上修改扩展而来的，Bridge.net使用的是[NRefactory](https://github.com/icsharpcode/NRefactory)来解析语法树,这个库已经不再维护，也已经被[Roslyn](https://github.com/dotnet/roslyn)所替代，使用Roslyn才能更好的支持C#6.0以及未来的语法标准，且Bridge.NET使用的是字符串拼接直接生成代码的方式，而CSharp.lua是先输出lua AST，再输出lua源码，这种实现方式导致CSharp.lua在以下几点拥有巨大的优势，代码简洁以及可读性、编译速度、Bug修正与维护、新语法标准的支持等，这对实现一个工业级的编译器至关重要。
 
 ## 8. 是否可以支持.NET Core?
 尝试移植过，发现部分api在.NET Core 2.0才会支持，目前.NET Core 2.0还没有Release，等正式发布后，会切换到.NET Core 2.0。
