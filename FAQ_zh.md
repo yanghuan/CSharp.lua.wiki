@@ -40,7 +40,7 @@ end
 枚举使用时会直接转换成常数数值处理，默认就不需要保存其字面量相关的信息, 当需要使用字符信息时，会进行导出，例如使用 typeof、ToString、 Enum.TryPase等操作。
 
 ## 7.为什么不再使用[Bridge.lua](https://github.com/yanghuan/bridge.lua)?
-Bridge.lua是在[Bridge.NET](https://github.com/bridgedotnet/Bridge)基础上修改扩展而来的，Bridge.net使用的是[NRefactory](https://github.com/icsharpcode/NRefactory)来解析语法树,这个库已经不再维护，也已经被[Roslyn](https://github.com/dotnet/roslyn)所替代，使用Roslyn才能更好的支持C#6.0以及未来的语法标准，且Bridge.NET使用的是字符串拼接直接生成代码的方式，而CSharp.lua是先输出lua AST，再输出lua源码，这种实现方式导致CSharp.lua在以下几点拥有巨大的优势，代码简洁以及可读性、编译速度、Bug修正与维护、新语法标准的支持等，这对实现一个工业级的编译器至关重要。
+Bridge.lua是在[Bridge.NET](https://github.com/bridgedotnet/Bridge)基础上修改扩展而来的，Bridge.NET使用的是[NRefactory](https://github.com/icsharpcode/NRefactory)来解析语法树,这个库已经不再维护，也已经被[Roslyn](https://github.com/dotnet/roslyn)所替代，使用Roslyn才能更好的支持C#6.0以及未来的语法标准，且Bridge.NET使用的是字符串拼接直接生成代码的方式，而CSharp.lua是先输出lua AST，再输出lua源码，这种实现方式导致CSharp.lua在以下几点拥有巨大的优势，代码简洁以及可读性、编译速度、Bug修正与维护、新语法标准的支持等，这对实现一个工业级的编译器至关重要。
 
 ## 8. 是否可以支持.NET Core?
 尝试移植过，发现部分api在.NET Core 2.0才会支持，目前.NET Core 2.0还没有Release，等正式发布后，会切换到.NET Core 2.0。
