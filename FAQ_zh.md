@@ -2,7 +2,6 @@
 原则上所有的C#语法都将支持，目前实现到了C# 7.0。以下功能暂时未实现
 - async & await
 - 指针
-- 部分Linq 表达式语法，例如let语句
 - 引用返回(ref returns，7.0 语法)
 - 元组(ValueTuple，7.0 语法)
 
