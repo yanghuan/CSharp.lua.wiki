@@ -1,9 +1,8 @@
 ## 1.哪些C#语法不支持？
-原则上所有的C#语法都将支持，目前实现到了C# 7.0。以下功能暂时未实现
+原则上所有的C#语法都将支持，目前实现到了C# 7.0，仅以下功能暂时未实现。
 - async & await
 - 指针
 - 引用返回(ref returns，7.0 语法)
-- 元组(ValueTuple，7.0 语法)
 
 ## 2.支持哪些.NET类库？
 具体已经实现的见[CoreSystem.lua](https://github.com/yanghuan/CSharp.lua/tree/master/CSharp.lua/CoreSystem.Lua/CoreSystem),后面可能会在增加一些常用的，但是不会再增加多少了，这些已经基本够用了，已经包含了常用集合类以及Linq，CoreSystem.lua库是对照.NET类库的源码实现的，保证了与.NET类库接口的一致性。
