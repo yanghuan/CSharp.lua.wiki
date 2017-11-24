@@ -1,1 +1,3 @@
-## [元气封神](https://www.taptap.com/app/35564)
+## 元气封神
+
+[元气封神](https://www.taptap.com/app/35564)的PVE战斗使用的是与服务器相同的代码，服务器战斗模块是由C#语言开启，客户端使用其编译后的lua版本
