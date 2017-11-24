@@ -3,3 +3,7 @@
 
 ## FAQ
 [Chinese](https://github.com/yanghuan/CSharp.lua/wiki/FAQ_zh)
+
+
+## Use Case
+https://github.com/yanghuan/CSharp.lua/wiki/use_case
