@@ -10,10 +10,10 @@ If you find an error when you use it, you are welcome to pass [Issues](https://g
 The concrete has been realized see [Coresystem.lua](https://github.com/yanghuan/CSharp.lua/tree/master/CSharp.lua/CoreSystem.Lua/CoreSystem), it may be possible to add some commonly used, but not to increase the number of, these are basically enough, already contains the common collection classes and LINQ, The Coresystem.lua library is implemented against the source code of the. NET class library, ensuring consistency with the. NET class Library interface.
 
 ## 3.What if you use it in addition to the base Class library?
-When compiled by default, all assemblies in the underlying class library are automatically referenced, except for DLLs that need to be joined through command-line argument 'l', using the full path. The compilation passes, but it is necessary to import these libraries into the LUA environment and ensure interface invocation and naming rules.
+When compiled by default, all assemblies in the underlying class library are automatically referenced, except for DLLs that need to be joined through command-line argument 'l', using the full path. The compilation passes, but it is necessary to import these libraries into the lua environment and ensure interface invocation and naming rules.
 
 ## 4.Do you support reflection?
-Only the core metadata information is saved at the time of conversion, because LUA is a dynamic language that supports many dynamic operations, so it is possible to create classes through strings, invoke methods, and so on. In order to ensure the interface requirements of C #, partial reflection interfaces have been implemented, but it is not supported to rely on complex metadata information, such as obtaining the MethodInfo object with the specified name and parameter type.You can use the C # dynamic keyword to simplify related code.
+Only the core metadata information is saved at the time of conversion, because lua is a dynamic language that supports many dynamic operations, so it is possible to create classes through strings, invoke methods, and so on. In order to ensure the interface requirements of C#, partial reflection interfaces have been implemented, but it is not supported to rely on complex metadata information, such as obtaining the MethodInfo object with the specified name and parameter type.You can use the C# dynamic keyword to simplify related code.
 
 C#
 ```CSharp
@@ -37,11 +37,11 @@ end
 ## 5.Attribute support
 Because of the principle of preserving only the core metadata information, the default compile-time metadata information that is attached to the attribute is not stored. You can use the command line argument "-a" to open.
 
-## 6.Enumeration not exported?
-Enumeration is used to convert directly to constant numeric processing, and by default there is no need to save information about its literal amount, and when character information is required, it is exported, such as using TypeOf, ToString, Enum.trypase, and so on.
+## 6.Enum not exported?
+Enum is used to convert directly to constant numeric processing, and by default there is no need to save information about its literal amount, and when character information is required, it is exported, such as using typeOf, ToString, Enum.trypase, and so on.
 
 ## 7.Why not use [Bridge.lua](https://github.com/yanghuan/bridge.lua)?
-The Bridge.lua is modified on the basis of [bridge.net](Https://github.com/bridgedotnet/Bridge), bridge.net using [nrefactory](https://Github.com/icsharpcode/nrefactory) to parse the syntax tree, this library is no longer maintained, has been replaced by [Roslyn](Https://github.com/dotnet/roslyn), With Roslyn, you can better support C # 6.0 and Future Syntax standards (Bridge.net to Roslyn in version 17), and Bridge.net use string concatenation to generate code, and Csharp.lua is to output the LUA AST first, Again output LUA source, the difference in this way of implementation lead to Csharp.lua in the following points have great advantages, code simplicity and readability, compile speed, bug fixes and maintenance, support for new syntax standards, and so on, this is essential to implement an industrial-level compiler.
+The Bridge.lua is modified on the basis of [bridge.net](Https://github.com/bridgedotnet/Bridge), bridge.net using [nrefactory](https://Github.com/icsharpcode/nrefactory) to parse the syntax tree, this library is no longer maintained, has been replaced by [Roslyn](Https://github.com/dotnet/roslyn), With Roslyn, you can better support C# 6.0 and Future Syntax standards (Bridge.net may change to Roslyn in version 17), and Bridge.net use string concatenation to generate code, and CSharp.lua is to output the lua AST first, then output lua source, the difference in this way of implementation lead to CSharp.lua in the following points have great advantages, code simplicity and readability, compile speed, bug fixes and maintenance, support for new syntax standards, and so on, this is essential to implement an industrial-level compiler.
 
 ## 8. Can I run it in a non-Windows environment?
-The operating environment is. NET Core, which can be used across platforms.
+The run environment is .NET Core, which can be used across platforms.
