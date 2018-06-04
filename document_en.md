@@ -5,7 +5,7 @@ https://yanghuan.github.io/external/bridgelua-editor/index.html
 
 ## How To Use
 1) Compile the source code directory using [command line arguments](Https://github.com/yanghuan/CSharp.lua#how-to-use). If successful, a compiled lua files is generated in the output directory, and there is also a Manifest.lua manifest file.
-2) Use and load [Coresystem.lua](https://raw.githubusercontent.com/yanghuan/CSharp.lua/master/download/CoreSystem.lua.zip  ) library, require "All.lua" file.
+2) Use and load [Coresystem.lua](https://github.com/yanghuan/CSharp.lua/tree/master/CSharp.lua/CoreSystem.Lua) library, require "All.lua" file.
 3) Loads all generated LUA files through the Manifest.lua file. Manifest.lua processes dependencies between modules to ensure that all code is loaded correctly in this order.
 
 ## Sample
