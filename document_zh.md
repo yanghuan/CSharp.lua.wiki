@@ -5,7 +5,7 @@ https://yanghuan.github.io/external/bridgelua-editor/index.html
 
 ## 如何使用
 1) 使用[命令行指令](https://github.com/yanghuan/CSharp.lua#how-to-use)编译源代码目录。若成功，会在输出目录生成编译好了的lua文件，并且其中还有一个manifest.lua的清单文件。  
-2) 使用并加载[CoreSystem.lua](https://raw.githubusercontent.com/yanghuan/CSharp.lua/master/download/CoreSystem.lua.zip)库,require “All.lua“ 文件即可。  
+2) 使用并加载[CoreSystem.lua](https://github.com/yanghuan/CSharp.lua/tree/master/CSharp.lua/CoreSystem.Lua)库,require “All.lua“ 文件即可。  
 3) 通过manifest.lua文件加载所有生成的lua文件。manifest.lua 处理了各个模块之间的依赖关系，保证按此顺序可以正确加载所有的代码。
 
 ## 完整实例
