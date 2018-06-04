@@ -5,15 +5,15 @@ https://yanghuan.github.io/external/bridgelua-editor/index.html
 
 ## How To Use
 1) Compile the source code directory using [command line arguments](Https://github.com/yanghuan/CSharp.lua#how-to-use). If successful, a compiled lua files is generated in the output directory, and there is also a Manifest.lua manifest file.
-2) 使用并加载[CoreSystem.lua](https://raw.githubusercontent.com/yanghuan/CSharp.lua/master/download/CoreSystem.lua.zip)库,require “All.lua“ 文件即可。  
-3) 通过manifest.lua文件加载所有生成的lua文件。manifest.lua 处理了各个模块之间的依赖关系，保证按此顺序可以正确加载所有的代码。
+2) Use and load [Coresystem.lua](https://raw.githubusercontent.com/yanghuan/CSharp.lua/master/download/CoreSystem.lua.zip  ) library, require "All.lua" file.
+3) Loads all generated LUA files through the Manifest.lua file. Manifest.lua processes dependencies between modules to ensure that all code is loaded correctly in this order.
 
-## 完整实例
+## Sample
 - [fibonacci](https://github.com/yanghuan/CSharp.lua/tree/master/test/fibonacci)
-可参考此实例的配置，其完成C# code --> Lua  code --> load lua and run 的完整流程。
+Refer to the configuration of this instance, which completes the complete process of C # code--> LUA Code--> load LUA and run.
 
-交流讨论
+Communication
 -------
-- [常见问题](https://github.com/yanghuan/CSharp.lua/wiki/FAQ_zh)
+- [FAQ](https://github.com/yanghuan/CSharp.lua/wiki/FAQ_en)
 - [Issues](https://github.com/yanghuan/CSharp.lua/issues)
-- 邮箱：sy.yanghuan@gmail.com
+- Mail：sy.yanghuan@gmail.com
