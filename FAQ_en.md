@@ -1,5 +1,5 @@
-## 1.Which C # syntax is not supported?
-In principle all C # syntax will be supported, currently implemented to C # 7.0, only the following features are temporarily not implemented.
+## 1.Which C# syntax is not supported?
+In principle all C# syntax will be supported, currently implemented to C# 7.0, only the following features are temporarily not implemented.
 - async & await
 - Most pointer operations
 - ref returns(C# 7.0)
