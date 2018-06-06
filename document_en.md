@@ -1,4 +1,4 @@
-CSharp.lua is an `industrial-quality` compiler that converts C # code into lua code, generates an equivalent and `readable` lua code, and makes a reasonably efficient transition to lua syntax, `supporting all the syntax features of C # 7.0` and implementing the [Coresystem.lua](Https://github.com/yanghuan/CSharp.lua#coresystemlua) library to support the most core and basic interfaces in the. NET class Library.
+CSharp.lua is an `industrial-quality` compiler that converts C # code into lua code, generates an equivalent and `readable` lua code, and makes a reasonably efficient transition to lua syntax, `supporting all the syntax features of C# 7.0` and implementing the [Coresystem.lua](Https://github.com/yanghuan/CSharp.lua#coresystemlua) library to support the most core and basic interfaces in the. NET class Library.
 
 ## Online Try
 https://yanghuan.github.io/external/bridgelua-editor/index.html
