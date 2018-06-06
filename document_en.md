@@ -10,7 +10,7 @@ https://yanghuan.github.io/external/bridgelua-editor/index.html
 
 ## Sample
 - [fibonacci](https://github.com/yanghuan/CSharp.lua/tree/master/test/fibonacci)
-Refer to the configuration of this instance, which completes the complete process of C # code--> lua Code--> load lua and run.
+refer to the configuration of this instance, which completes the complete process of C # code--> lua Code--> load lua and run.
 
 Communication
 -------
