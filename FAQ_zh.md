@@ -69,7 +69,7 @@ Main = function (args)
 
   --insert lua code
   print('insert lua code')
-  end
+end
 ```
 编译时符号__CSharpLua__会被定义
 
