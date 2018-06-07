@@ -62,14 +62,14 @@ end
 ```
 输出
 ```
- local Main
-    Main = function (args) 
-      local i = "hello, word"
-      print(i)
+local Main
+Main = function (args) 
+  local i = "hello, word"
+  print(i)
 
-      --insert lua code
-      print('insert lua code')
-    end
+  --insert lua code
+  print('insert lua code')
+  end
 ```
 编译时符号__CSharpLua__会被定义
 
