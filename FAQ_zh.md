@@ -9,11 +9,11 @@
 ## 2.支持哪些.NET类库？
 具体已经实现的见[CoreSystem.lua](https://github.com/yanghuan/CSharp.lua/tree/master/CSharp.lua/CoreSystem.Lua/CoreSystem),后面可能会在增加一些常用的，但是不会再增加多少了，这些已经基本够用了，已经包含了常用集合类以及Linq，CoreSystem.lua库是对照.NET类库的源码实现的，保证了与.NET类库接口的一致性。
 
-## 3.如果使用到了除基础类库以外的怎么办？
+## 3.如果使用到了除基础类库以外的怎么办？1. 
 默认编译时，会自动引用基础类库中的所有程序集，除此之外的dll需要通过命令行参数'-l'进行加入，需使用完整路径。这样编译会通过，但是需要自行把这些库导入到lua环境，并保证接口调用和命名规则。
 
 ## 4.是否支持反射？
-转换时仅保存了最为核心的元数据信息，由于lua是动态语言天然支持很多动态的操作，所以通过字符串创建类，调用方法等也是可以的。为保证C#的接口要求，也已经实现部分反射的接口，但是需要依赖复杂元数据信息的无法支持，例如获取指定名称与参数类型获取MethodInfo对象。可以使用C# dynamic关键字简化相关代码。  
+转换时仅保存了最为核心的元数据信息，由于lua是动态语言天然支持很多动态的操作，所以通过字符串创建类，调用方法等也是可以的。为保证C#的接口要求，也已经实现部分反射的接口，但是需要依赖复杂元数据信息的无法支持，例如获取指定名称与参数类型获取MethodInfo对象。可以使用C# dynamic关键字简化相关代码。
 
 C#
 ```CSharp
@@ -80,4 +80,4 @@ Bridge.lua是在[Bridge.NET](https://github.com/bridgedotnet/Bridge)基础上修
 运行环境是.NET Core，可跨平台使用。
 
 ## 10.Unity3D的Lua热更新解决方案的支持
-按照[问题3](https://github.com/yanghuan/CSharp.lua/wiki/FAQ_zh#3%E5%A6%82%E6%9E%9C%E4%BD%BF%E7%94%A8%E5%88%B0%E4%BA%86%E9%99%A4%E5%9F%BA%E7%A1%80%E7%B1%BB%E5%BA%93%E4%BB%A5%E5%A4%96%E7%9A%84%E6%80%8E%E4%B9%88%E5%8A%9E)的答复自行处理，使用ulua, slua, tolua, xlua 等等的，均需要自行完成适配工作，由于开发此工具时，项目已经近乎完成，也已经支持服务器端代码导出为lua提供给客户端使用，就没有再进行支持Unity环境的开发。
+tolua的支持已经开始实现[CSharpLuaForUnity](https://github.com/yanghuan/CSharpLuaForUnity),使用xlua或者slua的需要自行完成适配。
