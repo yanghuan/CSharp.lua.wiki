@@ -80,4 +80,4 @@ Bridge.lua是在[Bridge.NET](https://github.com/bridgedotnet/Bridge)基础上修
 运行环境是.NET Core，可跨平台使用。
 
 ## 10.Unity3D的Lua热更新解决方案的支持
-tolua的支持已经开始实现[CSharpLuaForUnity](https://github.com/redmoon/CSharpLuaForUnity),使用xlua或者slua的需要自行完成适配。
+tolua的支持已经开始实现[CSharpLuaForUnity](https://github.com/yanghuan/CSharpLuaForUnity),使用xlua或者slua的需要自行完成适配。
