@@ -74,7 +74,7 @@ end
 编译时符号__CSharpLua__会被定义
 
 ## 8.为什么不再使用[Bridge.lua](https://github.com/yanghuan/bridge.lua)?
-Bridge.lua是在[Bridge.NET](https://github.com/bridgedotnet/Bridge)基础上修改扩展而来的，Bridge.NET使用的是[NRefactory](https://github.com/icsharpcode/NRefactory)来解析语法树，这个库已经不再维护，已经被[Roslyn](https://github.com/dotnet/roslyn)所替代，使用Roslyn才能更好的支持C# 6.0以及未来的语法标准(Bridge.NET在17版本有计划切换至Roslyn)，且Bridge.NET使用的是字符串拼接生成代码的方式，而CSharp.lua是先输出lua AST，再输出lua源码，这种实现方式的差异导致CSharp.lua在以下几点拥有巨大的优势，代码简洁以及可读性、编译速度、Bug修正与维护、新语法标准的支持等，这对实现一个工业级的编译器至关重要。且我个人认为Bridge.NET整体代码质量较为一般，考虑到不断的维护与实际项目中使用，需要更简洁有力的实现方式。
+Bridge.lua是在[Bridge.NET](https://github.com/bridgedotnet/Bridge)基础上修改扩展而来的，Bridge.NET使用的是[NRefactory](https://github.com/icsharpcode/NRefactory)来解析语法树，这个库已经不再维护，已经被[Roslyn](https://github.com/dotnet/roslyn)所替代，使用Roslyn才能更好的支持C# 6.0以及未来的语法标准(Bridge.NET在17版本有计划切换至Roslyn)，且Bridge.NET使用的是字符串拼接生成代码的方式，而CSharp.lua是先输出lua AST，再输出lua源码，这种实现方式的差异导致CSharp.lua在以下几点拥有巨大的优势，代码简洁以及可读性、编译速度、Bug修正与维护、新语法标准的支持等，这对实现一个工业级的编译器至关重要。考虑到不断的维护与实际项目中使用，需要更简洁有力的实现方式。
 
 ## 9. 是否可在非windows环境下运行?
 运行环境是.NET Core，可跨平台使用。
