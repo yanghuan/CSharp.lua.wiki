@@ -72,8 +72,12 @@ end
 ```
 the symbol "__CSharpLua__" is defined.
 
-## 8.Why not use [Bridge.lua](https://github.com/yanghuan/bridge.lua)?
+## 9.How to change some of the generated behavior?
+1. The metadata configuration file (xml format) can be provided via the command line parameter "-m" to control some export behavior. It can be written with reference to [System.xml](https://github.com/yanghuan/CSharp.lua/blob/master/CSharp.lua/System.xml), which controls some code generation rules of the standard library.  
+2. Refer to https://github.com/yanghuan/CSharp.lua/wiki/attributes_zh and currently support writing a small number of properties in the annotations document.
+
+## 10.Why not use [Bridge.lua](https://github.com/yanghuan/bridge.lua)?
 The Bridge.lua is modified on the basis of [bridge.net](Https://github.com/bridgedotnet/Bridge), bridge.net using [nrefactory](https://Github.com/icsharpcode/nrefactory) to parse the syntax tree, this library is no longer maintained, has been replaced by [Roslyn](Https://github.com/dotnet/roslyn), With Roslyn, you can better support C# 6.0 and Future Syntax standards (Bridge.net may change to Roslyn in version 17), and Bridge.net use string concatenation to generate code, and CSharp.lua is to output the lua AST first, then output lua source, the difference in this way of implementation lead to CSharp.lua in the following points have great advantages, code simplicity and readability, compile speed, bug fixes and maintenance, support for new syntax standards, and so on, this is essential to implement an industrial-level compiler.
 
-## 9. Can I run it in a non-Windows environment?
+## 11. Can I run it in a non-Windows environment?
 The run environment is .NET Core, which can be used across platforms.
