@@ -12,8 +12,10 @@ https://yanghuan.github.io/external/bridgelua-editor/index.html
 - [fibonacci](https://github.com/yanghuan/CSharp.lua/tree/master/test/fibonacci)
 refer to the configuration of this instance, which completes the complete process of C # code--> lua Code--> load lua and run.
 
+## FAQ
+https://github.com/yanghuan/CSharp.lua/wiki/FAQ_en
+
 Communication
 -------
-- [FAQ](https://github.com/yanghuan/CSharp.lua/wiki/FAQ_en)
 - [Issues](https://github.com/yanghuan/CSharp.lua/issues)
 - Mail：sy.yanghuan@gmail.com
