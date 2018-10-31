@@ -12,8 +12,10 @@ https://yanghuan.github.io/external/bridgelua-editor/index.html
 - [fibonacci](https://github.com/yanghuan/CSharp.lua/tree/master/test/fibonacci)
 可参考此实例的配置，其完成C# code --> Lua  code --> load lua and run 的完整流程。
 
+## 常见答疑
+https://github.com/yanghuan/CSharp.lua/wiki/FAQ_zh
+
 交流讨论
 -------
-- [常见问题](https://github.com/yanghuan/CSharp.lua/wiki/FAQ_zh)
 - [Issues](https://github.com/yanghuan/CSharp.lua/issues)
 - 邮箱：sy.yanghuan@gmail.com
