@@ -17,5 +17,5 @@ public int Field { get; set; }
 /// </summary>
 public class A { }
 ```
-此类不会导出到生成的lua文件中，可属性可作用在类、方法、属性。
+此类不会导出到生成的lua文件中，此属性可作用在类、方法、属性。
 
