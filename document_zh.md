@@ -19,3 +19,4 @@ https://github.com/yanghuan/CSharp.lua/wiki/FAQ_zh
 -------
 - [Issues](https://github.com/yanghuan/CSharp.lua/issues)
 - 邮箱：sy.yanghuan@gmail.com
+- QQ群: 715350749 
