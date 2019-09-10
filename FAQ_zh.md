@@ -85,3 +85,6 @@ Bridge.lua是在[Bridge.NET](https://github.com/bridgedotnet/Bridge)基础上修
 
 ## 11.Unity3D的Lua热更新解决方案的支持
 tolua的支持已经开始实现[CSharpLuaForUnity](https://github.com/yanghuan/CSharpLuaForUnity),使用xlua或者slua的需要自行完成适配。
+
+## 12.如何传递预处理符号？
+-csc 参数可以传入[C#编译器参数](https://docs.microsoft.com/zh-cn/dotnet/csharp/language-reference/compiler-options/index)。例如定义DEBUG符号 -csc /define:DEBUG
