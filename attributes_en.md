@@ -18,3 +18,26 @@ Automatic properties are not processed into fields, and corresponding get and se
 public class A { }
 ```
 This class is not exported to the generated lua file, and attributes can be applied to classes, methods, and properties.
+
+### @CSharpLua.Template
+```
+  public static class Api {
+    /// <summary>
+    /// @CSharpLua.Template = "print({0})"
+    /// </summary>
+    public extern static void Print(object a);
+
+    /// <summary>
+    /// @CSharpLua.Template = "print({0}, {1})"
+    /// </summary>
+    public extern static void Print(object a, object b);
+
+    /// <summary>
+    /// @CSharpLua.Template = "print({*0})"
+    /// </summary>
+    public extern static void Print(params object[] args);
+  }
+```
+This attribute can be applied to methods. Template writing rules can be referenced. [How to change some of the generated behavior](https://github.com/yanghuan/CSharp.lua/wiki/FAQ_en#9how-to-change-some-of-the-generated-behavior)'s Description of part 1.
+
+
