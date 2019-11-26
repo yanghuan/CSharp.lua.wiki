@@ -70,7 +70,7 @@ Main = function (args)
   print('insert lua code')
 end
 ```
-the symbol "__CSharpLua__" is defined.
+the symbol __CSharpLua__ is defined.
 
 ## 9.How to change some of the generated behavior?
 1. The metadata configuration file (xml format) can be provided via the command line parameter "-m" to control some export behavior. It can be written with reference to [System.xml](https://github.com/yanghuan/CSharp.lua/blob/master/CSharp.lua/System.xml), which controls some code generation rules of the standard library.  
