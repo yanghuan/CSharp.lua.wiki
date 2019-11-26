@@ -81,3 +81,6 @@ The Bridge.lua is modified on the basis of [bridge.net](Https://github.com/bridg
 
 ## 11. Can I run it in a non-Windows environment?
 The run environment is .NET Core, which can be used across platforms.
+
+## 12.How do I pass a define symbol?
+-csc parameters can be passed in to the compiler parameters (https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/compiler-options/index). For example, define the DEBUG symbol -csc /define:DEBUG
