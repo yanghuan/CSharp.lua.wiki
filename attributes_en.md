@@ -38,6 +38,6 @@ This class is not exported to the generated lua file, and attributes can be appl
     public extern static void Print(params object[] args);
   }
 ```
-This attribute can be applied to methods. Template writing rules can be referenced. [How to change some of the generated behavior](https://github.com/yanghuan/CSharp.lua/wiki/FAQ_en#9how-to-change-some-of-the-generated-behavior)'s Description of part 1.
+This attribute can be applied to methods or fields. Template writing rules can be referenced. [How to change some of the generated behavior](https://github.com/yanghuan/CSharp.lua/wiki/FAQ_en#9how-to-change-some-of-the-generated-behavior)'s Description of part 1.
 
 
