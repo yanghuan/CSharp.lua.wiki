@@ -10,3 +10,6 @@ The PVE fight uses the same code as the server, which is developed by the C# lan
 
 ## CSharpLuaForUnity
 https://github.com/yanghuan/CSharpLuaForUnity
+
+## DCET
+https://github.com/DukeChiang/DCET
