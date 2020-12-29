@@ -40,4 +40,18 @@ This class is not exported to the generated lua file, and attributes can be appl
 ```
 This attribute can be applied to methods or fields. Template writing rules can be referenced. [How to change some of the generated behavior](https://github.com/yanghuan/CSharp.lua/wiki/FAQ_en#9how-to-change-some-of-the-generated-behavior)'s Description of part 1.
 
+### @CSharpLua.Params
 
+```
+/// <summary>
+/// @CSharpLua.Params
+/// </summary>
+public static void Print(string format, params object[] args)
+{
+}
+```
+*output*
+```
+Print = function (format, ...)
+end
+```
