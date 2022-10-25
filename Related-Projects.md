@@ -4,6 +4,9 @@
 ## War3Net
 [War3Net](https://github.com/Drake53/War3Net) is a .NET implementation of Warcraft III related libraries.
 
+## WCSharp
+[WCSharp](https://github.com/Orden4/WCSharp) This is a set of libraries designed to assist in the WarCraft III mapmaking using C#
+
 ## 元气封神
 [元气封神](https://www.taptap.com/app/35564)
 The PVE fight uses the same code as the server, which is developed by the C# language, and the client uses its compiled Lua code.
