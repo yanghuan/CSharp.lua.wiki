@@ -7,6 +7,9 @@
 ## WCSharp
 [WCSharp](https://github.com/Orden4/WCSharp) This is a set of libraries designed to assist in the WarCraft III mapmaking using C#
 
+## DefoldSharp
+[DefoldSharp](https://github.com/RealityStop/DefoldSharp) C# support for the Defold game engine. This is implemented as a transpiler that will convert valid C# to valid lua with Defold game integrations provided.
+
 ## 元气封神
 [元气封神](https://www.taptap.com/app/35564)
 The PVE fight uses the same code as the server, which is developed by the C# language, and the client uses its compiled Lua code.
